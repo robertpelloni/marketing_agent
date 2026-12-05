@@ -126,3 +126,7 @@ yarn.lock
 # pi-lens generated caches
 .pi-lens/cache/
 **/.pi-lens/cache/
+
+# HyperNexus runtime state (never track)
+.hypernexus/
+**/.hypernexus/
